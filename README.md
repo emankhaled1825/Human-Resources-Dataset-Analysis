@@ -1,42 +1,16 @@
 # Human Resources Dataset Analysis
 
-A comprehensive HR analytics project using Power BI to clean employee data, answer business questions, build interactive dashboards, and deliver actionable insights.
+A comprehensive HR analytics project analyzing employee performance, satisfaction, and retention, cleaning and structuring datasets, answering key business questions, and building interactive dashboards with actionable insights.
 
-## Project Overview
-This project aims to analyze an HR dataset to uncover insights about employee performance, satisfaction, and retention. The project is divided into 4 phases:
-1. Data Cleaning & Preprocessing (Week 1)
-2. Analysis Questions Phase (Week 2)
-3. Dashboard Phase (Week 3)
-4. Final Presentation (Week 4)
+## Tools & Technologies
+* **Microsoft Excel** (`DASHBOARD DEPI.xlsx`)
+* **SQL** (`DataCleaning.sql`)
+* **Power BI** (`FinalProjectDEPI_Star_Final.pbix`)
 
-## Team Members
-| Name | Role |
-|------|------|
-| Eman Khaled Atta | Team Leader |
-| Muhrail Magdy Albadry | Week 1: Data Cleaning & Preprocessing |
-| Ganna Raafat Esmail | Week 2: Analysis Questions Phase |
-| Sohaila Mohamed Heakel | Week 3: Dashboard Phase |
-| Nourhan Mahmoud Rashad | Week 4: Final Presentation |
-
-## Instructor
-Eng. Kareem Bakli
-
-## Dataset
-The dataset is available in the `HR` folder in this repository.
-
-## Tools Used
-- Microsoft Excel
-- Python
-- SQL
-- Power BI
-- Power Query
-- DAX
-
-## Project Status
-- [ ] Week 1: Data Cleaning & Preprocessing
-
-
-
-- [ ] Week 2: Analysis Questions Phase
-- [ ] Week 3: Dashboard Phase
-- [ ] Week 4: Final Presentation
+## Project Structure (`FinalProjectDEPI`)
+* **`Cleaned_Data/`**: Cleaned CSV datasets (`EducationLevel_Clean.csv`, `Employee_Clean.csv`, `PerformanceRating_Clean.csv`, `RatingLevel_Clean.csv`, `SatisfiedLevel_Clean.csv`)
+* **`Dashboard_Visuals/`**: Dashboard screenshots and visual icons
+* **`AnalysisQuestions.pdf`**: Business questions and analytical requirements
+* **`DataCleaning.sql`**: SQL queries used for data cleaning and preparation
+* **`DASHBOARD DEPI.xlsx`**: Excel workbook and dashboard deliverable
+* **`FinalProjectDEPI_Star_Final.pbix`**: Power BI report with star-schema data model and interactive visuals
