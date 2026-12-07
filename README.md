@@ -56,7 +56,7 @@ Analyze employee performance, satisfaction, and retention using SQL, Excel, and 
 | Team Member | Role & Responsibilities |
 |-------------|-------------------------|
 | **All team members** | Data cleaning and preprocessing, proposing analysis questions, reviewing dashboard insights, and rehearsing the final presentation |
-| **Eman Khaled Atta** | Team leadership, project coordination, SQL cleaning documentation, and Power BI data modeling |
+| **Eman Khaled Atta** | Team Leader |
 | **Muhrail Magdy Albadry** | Week 1: Data Cleaning & Preprocessing |
 | **Ganna Raafat Esmail** | Week 2: Analysis Questions Phase |
 | **Sohaila Mohamed Heakel** | Week 3: Dashboard Phase & Visual Design |
