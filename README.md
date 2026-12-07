@@ -97,3 +97,9 @@ Human-Resources-Dataset-Analysis/
 │   └── 📈 FinalProjectDEPI_Star_Final.pbix  # Star-schema Power BI report and dashboard
 │
 └── 📄 README.md
+
+✨ Thank you for visiting ✨
+
+
+
+✨ Thank you for visiting ✨
