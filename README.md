@@ -98,8 +98,11 @@ Human-Resources-Dataset-Analysis/
 │
 └── 📄 README.md
 
-✨ Thank you for visiting ✨
+
+```
+
+---
+
+## ✨ Thank you for visiting ✨
 
 
-
-✨ Thank you for visiting ✨
