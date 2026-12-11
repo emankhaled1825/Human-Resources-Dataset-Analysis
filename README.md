@@ -74,7 +74,7 @@ Analyze employee performance, satisfaction, and retention using SQL, Excel, and 
 ---
 
 ## 🛠️ Tools
-Power Query · Power BI (DAX) · SQL · Microsoft Excel
+Power Query · Power BI (DAX) · SQL · Python · Microsoft Excel
 
 ---
 
@@ -89,11 +89,12 @@ Power Query · Power BI (DAX) · SQL · Microsoft Excel
 Human-Resources-Dataset-Analysis/
 │
 ├── 📁 FinalProjectDEPI/
-│   ├── 📁 Cleaned_Data/          # Cleaned HR dataset files (_Clean.csv)
-│   ├── 📁 Dashboard_Visuals/     # Exported dashboard screenshots and visual assets
-│   ├── 📄 AnalysisQuestions.pdf  # Documented business and analytical questions
-│   ├── 📄 DataCleaning.sql       # SQL queries used for data cleaning and preparation
-│   ├── 📊 PROJECT depi -.xlsx    # Interactive Excel dashboard
-│   └── 📈 FinalProjectDEPI_Star_Final.pbix  # Star-schema Power BI report and dashboard
+│   ├── 📁 Cleaned_Data/                 # Cleaned HR dataset files (_Clean.csv)
+│   ├── 📁 Dashboard_Visuals/            # Exported dashboard screenshots and visual assets
+│   ├── 📄 AnalysisQuestions.pdf         # Documented business and analytical questions
+│   ├── 📄 DataCleaning.sql              # SQL queries used for data cleaning and preparation
+│   ├── 📄 HR_Analytics_Presentation.sql # Additional HR analytics and presentation SQL queries
+│   ├── 📊 PROJECT depi -.xlsx           # Interactive Excel dashboard
+│   └── 📈 FinalProjectDEPI_Star_Final.pbix # Star-schema Power BI report and dashboard
 │
 └── 📄 README.md
