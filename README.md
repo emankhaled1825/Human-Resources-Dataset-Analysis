@@ -104,7 +104,7 @@ Human-Resources-Dataset-Analysis/
 🐍 Python Notebook
 You can access the Python notebook used in this project on Google Colab:
 
-HR Analytics Python Notebook (Google Colab)
+HR Analytics Python Notebook (https://colab.research.google.com/drive/1ARsb8mCPyoGOAf9fzBMcR4nBot8saAnS?usp=sharing)
 
 ---
 
