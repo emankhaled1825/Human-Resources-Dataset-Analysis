@@ -60,7 +60,7 @@ Analyze employee performance, satisfaction, and retention using SQL, Excel, and 
 | **Muhrail Magdy Albadry** | Week 1: Data Cleaning & Preprocessing |
 | **Ganna Raafat Esmail** | Week 2: Analysis Questions Phase |
 | **Sohaila Mohamed Heakel** | Week 3: Dashboard Phase & Visual Design |
-| **Nourhan Mahmoud Rashad** | Data Modeling |
+| **Nourhan Mahmoud Rashad** | Week 4: Data Modeling |
 
 ---
 
@@ -98,3 +98,17 @@ Human-Resources-Dataset-Analysis/
 │   └── 📈 FinalProjectDEPI_Star_Final.pbix # Star-schema Power BI report and dashboard
 │
 └── 📄 README.md
+
+---
+
+🐍 Python Notebook
+You can access the Python notebook used in this project on Google Colab:
+
+HR Analytics Python Notebook (Google Colab)
+
+---
+
+✨ Thank you for visiting ✨
+
+
+
