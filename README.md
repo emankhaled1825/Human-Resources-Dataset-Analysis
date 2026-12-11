@@ -60,7 +60,7 @@ Analyze employee performance, satisfaction, and retention using SQL, Excel, and 
 | **Muhrail Magdy Albadry** | Week 1: Data Cleaning & Preprocessing |
 | **Ganna Raafat Esmail** | Week 2: Analysis Questions Phase |
 | **Sohaila Mohamed Heakel** | Week 3: Dashboard Phase & Visual Design |
-| **Nourhan Mahmoud Rashad** | Week 4: Final Report & Presentation |
+| **Nourhan Mahmoud Rashad** | Data Modeling |
 
 ---
 
