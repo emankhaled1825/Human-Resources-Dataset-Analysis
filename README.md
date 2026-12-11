@@ -16,10 +16,10 @@ Human Resources Dataset Analysis
 An interactive HR analytics project analyzing employee performance, satisfaction, and retention across cleaned HR datasets to support workforce insights and data-driven HR decisions.
 
 The source HR tables (employees, performance, satisfaction, ratings, and education levels) were cleaned, standardized, and combined into one consistent star-schema model and interactive dashboards that help users understand:
-* How employee performance and satisfaction levels are distributed across departments and segments
-* Which factors relate most strongly to employee retention and turnover risk
-* How employee ratings, tenure, and compensation compare across different workforce groups
-* What actionable steps HR teams can take to improve employee engagement and retention
+- How employee performance and satisfaction levels are distributed across departments and segments
+- Which factors relate most strongly to employee retention and turnover risk
+- How employee ratings, tenure, and compensation compare across different workforce groups
+- What actionable steps HR teams can take to improve employee engagement and retention
 
 ---
 
@@ -46,7 +46,7 @@ Analyze employee performance, satisfaction, and retention using SQL, Excel, and 
 | 3 | Analysis Questions | Defining and structuring core business and analytical questions (`AnalysisQuestions.pdf`) |
 | 4 | Data Modeling | Designing a star-schema data model with fact and dimension tables and clean one-to-many relationships |
 | 5 | DAX Measures | Creating analytical DAX measures and calculated columns for performance, satisfaction, and retention KPIs |
-| 6 | Dashboard Development | Building interactive Power BI (`FinalProjectDEPI_Star_Final.pbix`) and Excel (`DASHBOARD DEPI.xlsx`) dashboards |
+| 6 | Dashboard Development | Building interactive Power BI (`FinalProjectDEPI_Star_Final.pbix`) and Excel (`PROJECT depi -.xlsx`) dashboards |
 | 7 | Insights & Presentation | Summarizing key insights, dashboard visuals (`Dashboard_Visuals`), and actionable recommendations |
 
 ---
@@ -93,16 +93,7 @@ Human-Resources-Dataset-Analysis/
 │   ├── 📁 Dashboard_Visuals/     # Exported dashboard screenshots and visual assets
 │   ├── 📄 AnalysisQuestions.pdf  # Documented business and analytical questions
 │   ├── 📄 DataCleaning.sql       # SQL queries used for data cleaning and preparation
-│   ├── 📊 DASHBOARD DEPI.xlsx    # Interactive Excel dashboard
+│   ├── 📊 PROJECT depi -.xlsx    # Interactive Excel dashboard
 │   └── 📈 FinalProjectDEPI_Star_Final.pbix  # Star-schema Power BI report and dashboard
 │
 └── 📄 README.md
-
-
-```
-
----
-
-## ✨ Thank you for visiting ✨
-
-
