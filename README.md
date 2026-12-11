@@ -98,13 +98,13 @@ Human-Resources-Dataset-Analysis/
 │   └── 📈 FinalProjectDEPI_Star_Final.pbix # Star-schema Power BI report and dashboard
 │
 └── 📄 README.md
-
+```
 ---
 
 🐍 Python Notebook
 You can access the Python notebook used in this project on Google Colab:
 
-HR Analytics Python Notebook (https://colab.research.google.com/drive/1ARsb8mCPyoGOAf9fzBMcR4nBot8saAnS?usp=sharing)
+[HR Analytics Python Notebook (Google Colab)](https://colab.research.google.com/drive/1ARsb8mCPyoGOAf9fzBMcR4nBot8saAnS?usp=sharing)
 
 ---
 
